@@ -1,7 +1,7 @@
 # AH.NOJABAIEE
 
 <p align="center">
-&#x20; \<strong>FRONT-END DEVELOPER · TECHNICAL SEO SPECIALIST\</strong>
+&#x20; <strong>FRONT-END DEVELOPER · TECHNICAL SEO SPECIALIST</strong>
 </p>
 
 <p align="center">
@@ -9,16 +9,16 @@
 </p>
 
 <p align="center">
-&#x20; \<a href="[https://ah-nojabaiee-portfolio.vercel.app/](https://ah-nojabaiee-portfolio.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge&labelColor=161B22](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge\&labelColor=161B22)" alt="Explore Live Portfolio" />
-&#x20; \</a>
-&#x20; \&nbsp;
-&#x20; \<a href="[https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio](https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=24292F](https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=24292F)" alt="View GitHub Source" />
-&#x20; \</a>
+&#x20; <a href="[https://ah-nojabaiee-portfolio.vercel.app/](https://ah-nojabaiee-portfolio.vercel.app/)">
+&#x20;   <img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge&labelColor=161B22](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge\&labelColor=161B22)" alt="Explore Live Portfolio" />
+&#x20; </a>
+&#x20; &nbsp;
+&#x20; <a href="[https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio](https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio)">
+&#x20;   <img src="[https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=24292F](https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=24292F)" alt="View GitHub Source" />
+&#x20; </a>
 </p>
 
-<p align="center">   \<img src="./public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio — Homepage Preview" width="100%" /> \</p>
+<p align="center">   <img src="./public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio — Homepage Preview" width="100%" /> </p>
 
 <h3 align="center">BUILT WITH\</h3>
 
