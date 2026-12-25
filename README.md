@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-&#x20; <a href="[https://ah-nojabaiee-portfolio.vercel.app/](https://ah-nojabaiee-portfolio.vercel.app/)">
+&#x20; <a href="[https://ah-nojabaiee-portfolio.vercel.app](https://ah-nojabaiee-portfolio.vercel.app)">
 &#x20;   <img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge&labelColor=161B22](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge\&labelColor=161B22)" alt="Explore Live Portfolio" />
 &#x20; </a>
 &#x20; &nbsp;
