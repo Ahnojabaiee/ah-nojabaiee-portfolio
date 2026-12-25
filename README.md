@@ -44,7 +44,7 @@ The portfolio presents my work, technical skills, professional experience, and a
 The VS Code-inspired workspace, featuring editor tabs, navigation, profile information, and a customizable interface.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/01-home.png" alt="Main Portfolio Interface" width="100%" />
+&#x20; \<img src="public/images/readme/01-home.webp" alt="Main Portfolio Interface" width="100%" />
 </p>
 
 ### 02. Command Palette
@@ -52,7 +52,7 @@ The VS Code-inspired workspace, featuring editor tabs, navigation, profile infor
 Keyboard-driven navigation with a searchable command palette.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/02-command-palette.png" alt="Interactive Command Palette" width="100%" />
+&#x20; \<img src="public/images/readme/02-command-palette.webp" alt="Interactive Command Palette" width="100%" />
 </p>
 
 ### 03. Interactive Terminal
@@ -60,7 +60,7 @@ Keyboard-driven navigation with a searchable command palette.
 An integrated terminal experience with custom commands and interactive responses.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/03-terminal.png" alt="Interactive Portfolio Terminal" width="100%" />
+&#x20; \<img src="public/images/readme/03-terminal.webp" alt="Interactive Portfolio Terminal" width="100%" />
 </p>
 
 ### 04. Projects & Case Studies
@@ -68,8 +68,8 @@ An integrated terminal experience with custom commands and interactive responses
 A closer look at selected projects, including Vamgard and Kiasho, with dedicated case studies and visual galleries.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/04-projects.png" alt="Projects and Case Studies" width="100%" />
-&#x20; \<img src="public/images/readme/04-projects1.png" alt="Projects and Case Studies" width="100%" />
+&#x20; \<img src="public/images/readme/04-projects.webp" alt="Projects and Case Studies" width="100%" />
+&#x20; \<img src="public/images/readme/04-projects1.webp" alt="Projects and Case Studies" width="100%" />
 </p>
 
 ### 05. Live SEO Lab
@@ -77,7 +77,7 @@ A closer look at selected projects, including Vamgard and Kiasho, with dedicated
 An interactive SEO evaluation environment with weighted rules, scoring, Google-style previews, and configurable test scenarios.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/05-seo-lab.png" alt="Interactive SEO Lab" width="100%" />
+&#x20; \<img src="public/images/readme/05-seo-lab.webp" alt="Interactive SEO Lab" width="100%" />
 </p>
 
 ### 06. Responsive Experience
@@ -85,7 +85,7 @@ An interactive SEO evaluation environment with weighted rules, scoring, Google-s
 Designed to adapt across desktop and mobile screen sizes.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/06-responsive.png" alt="Responsive Portfolio Layout" width="100%" />
+&#x20; \<img src="public/images/readme/06-responsive.webp" alt="Responsive Portfolio Layout" width="100%" />
 </p>
 
 ### 07. Persian / RTL Support
@@ -93,7 +93,7 @@ Designed to adapt across desktop and mobile screen sizes.
 A fully bilingual experience with Persian typography and right-to-left layout support.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/07-persian-rtl.png" alt="Persian RTL Portfolio Interface" width="100%" />
+&#x20; \<img src="public/images/readme/07-persian-rtl.webp" alt="Persian RTL Portfolio Interface" width="100%" />
 </p>
 
 ---
