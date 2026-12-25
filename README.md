@@ -1,31 +1,32 @@
-# AH.NOJABAIEE — Front-end × Technical SEO Portfolio
+# AH.NOJABAIEE
 
-<p align="center">
-&#x20; \<strong>A VS Code-Inspired Interactive Developer Portfolio\</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>FRONT-END DEVELOPER · TECHNICAL SEO SPECIALIST\</strong>
+\</p>
 
-<p align="center">
-&#x20; A bilingual personal portfolio built with Next.js 15, featuring an interactive editor-like interface, technical SEO tools, and immersive project case studies.
-</p>
+\<p align="center">
+&#x20; A VS Code-inspired interactive portfolio built to showcase my development journey, technical expertise, and creative projects.
+\</p>
 
-<p align="center">
-&#x20; \<a href="[https://ah-nojabaiee-portfolio.vercel.app](https://ah-nojabaiee-portfolio.vercel.app)">
-&#x20;   \<strong>🚀 LIVE DEMO — EXPLORE PORTFOLIO\</strong>
+\<p align="center">
+&#x20; \<a href="[https://ah-nojabaiee-portfolio.vercel.app/](https://ah-nojabaiee-portfolio.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge&labelColor=161B22](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge\&labelColor=161B22)" alt="Explore Live Portfolio" />
 &#x20; \</a>
-</p>
+&#x20; \&nbsp;
+&#x20; \<a href="[https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio](https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=24292F](https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=24292F)" alt="View GitHub Source" />
+&#x20; \</a>
+\</p>
 
-<p align="center">
-&#x20; \<img src="public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio Preview" width="100%" />
-</p>
+\<p align="center">   \<img src="./public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio — Homepage Preview" width="100%" /> \</p>
 
-<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge\&logo=next.js)" alt="Next.js 15" />
-&#x20; \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react)" alt="React 19" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript" />
-&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge&logo=tailwindcss](https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge\&logo=tailwindcss)" alt="Tailwind CSS" />
-</p>
+\<h3 align="center">BUILT WITH\</h3>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square&logo=next.js&logoColor=FFFFFF&labelColor=000000](https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square\&logo=next.js\&logoColor=FFFFFF\&labelColor=000000)" alt="Next.js 15" />   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=20232A](https://img.shields.io/badge/React-19-61DAFB?style=flat-square\&logo=react\&logoColor=61DAFB\&labelColor=20232A)" alt="React 19" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=FFFFFF)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=FFFFFF](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=FFFFFF)" alt="Tailwind CSS" /> \</p>
 
 ---
+
+
 
 ## ✨ Overview
 
@@ -44,7 +45,7 @@ The portfolio presents my work, technical skills, professional experience, and a
 The VS Code-inspired workspace, featuring editor tabs, navigation, profile information, and a customizable interface.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/01-home.webp" alt="Main Portfolio Interface" width="100%" />
+&#x20; <img src="public/images/readme/01-home.webp" alt="Main Portfolio Interface" width="100%" />
 </p>
 
 ### 02. Command Palette
@@ -52,7 +53,7 @@ The VS Code-inspired workspace, featuring editor tabs, navigation, profile infor
 Keyboard-driven navigation with a searchable command palette.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/02-command-palette.webp" alt="Interactive Command Palette" width="100%" />
+&#x20; <img src="public/images/readme/02-command-palette.webp" alt="Interactive Command Palette" width="100%" />
 </p>
 
 ### 03. Interactive Terminal
@@ -60,7 +61,7 @@ Keyboard-driven navigation with a searchable command palette.
 An integrated terminal experience with custom commands and interactive responses.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/03-terminal.webp" alt="Interactive Portfolio Terminal" width="100%" />
+&#x20; <img src="public/images/readme/03-terminal.webp" alt="Interactive Portfolio Terminal" width="100%" />
 </p>
 
 ### 04. Projects & Case Studies
@@ -68,8 +69,8 @@ An integrated terminal experience with custom commands and interactive responses
 A closer look at selected projects, including Vamgard and Kiasho, with dedicated case studies and visual galleries.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/04-projects.webp" alt="Projects and Case Studies" width="100%" />
-&#x20; \<img src="public/images/readme/04-projects1.webp" alt="Projects and Case Studies" width="100%" />
+&#x20; <img src="public/images/readme/04-projects.webp" alt="Projects and Case Studies" width="100%" />
+&#x20; <img src="public/images/readme/04-projects1.webp" alt="Projects and Case Studies" width="100%" />
 </p>
 
 ### 05. Live SEO Lab
@@ -77,7 +78,7 @@ A closer look at selected projects, including Vamgard and Kiasho, with dedicated
 An interactive SEO evaluation environment with weighted rules, scoring, Google-style previews, and configurable test scenarios.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/05-seo-lab.webp" alt="Interactive SEO Lab" width="100%" />
+&#x20; <img src="public/images/readme/05-seo-lab.webp" alt="Interactive SEO Lab" width="100%" />
 </p>
 
 ### 06. Responsive Experience
@@ -85,7 +86,7 @@ An interactive SEO evaluation environment with weighted rules, scoring, Google-s
 Designed to adapt across desktop and mobile screen sizes.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/06-responsive.webp" alt="Responsive Portfolio Layout" width="100%" />
+&#x20; <img src="public/images/readme/06-responsive.webp" alt="Responsive Portfolio Layout" width="100%" />
 </p>
 
 ### 07. Persian / RTL Support
@@ -93,7 +94,7 @@ Designed to adapt across desktop and mobile screen sizes.
 A fully bilingual experience with Persian typography and right-to-left layout support.
 
 <p align="center">
-&#x20; \<img src="public/images/readme/07-persian-rtl.webp" alt="Persian RTL Portfolio Interface" width="100%" />
+&#x20; <img src="public/images/readme/07-persian-rtl.webp" alt="Persian RTL Portfolio Interface" width="100%" />
 </p>
 
 ---
