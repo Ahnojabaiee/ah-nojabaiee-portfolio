@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# next.js
+.next
+out
+
+# env files (never commit real secrets)
+.env*
+!.env.example
+
+# deploy / tooling
+.vercel
+*.tsbuildinfo
+coverage
+
+# os / logs
+.DS_Store
+*.log

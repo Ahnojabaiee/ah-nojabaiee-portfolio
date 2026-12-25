@@ -1,0 +1,281 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="dark"] {
+  --bg: #090b10;
+  --bg-rgb: 9 11 16;
+  --panel: #10141d;
+  --panel-rgb: 16 20 29;
+  --panel2: #161d2b;
+  --panel2-rgb: 22 29 43;
+  --line: #232c3d;
+  --line-rgb: 35 44 61;
+  --muted: #94a0b8;
+  --muted-rgb: 148 160 184;
+  --text: #eef2f9;
+  --text-rgb: 238 242 249;
+  --accent: #b7f36b;
+  --accent-rgb: 183 243 107;
+  --accent2: #7aa2f7;
+  --accent2-rgb: 122 162 247;
+  --accent3: #c099ff;
+  --accent3-rgb: 192 153 255;
+  --spotlight: rgba(183, 243, 107, 0.13);
+}
+
+[data-theme="dracula"] {
+  --bg: #1e1f29;
+  --bg-rgb: 30 31 41;
+  --panel: #282a36;
+  --panel-rgb: 40 42 54;
+  --panel2: #343746;
+  --panel2-rgb: 52 55 70;
+  --line: #44475a;
+  --line-rgb: 68 71 90;
+  --muted: #a6b2d6;
+  --muted-rgb: 166 178 214;
+  --text: #f8f8f2;
+  --text-rgb: 248 248 242;
+  --accent: #50fa7b;
+  --accent-rgb: 80 250 123;
+  --accent2: #8be9fd;
+  --accent2-rgb: 139 233 253;
+  --accent3: #bd93f9;
+  --accent3-rgb: 189 147 249;
+  --spotlight: rgba(189, 147, 249, 0.16);
+}
+
+[data-theme="monokai"] {
+  --bg: #1e1f1c;
+  --bg-rgb: 30 31 28;
+  --panel: #272822;
+  --panel-rgb: 39 40 34;
+  --panel2: #34352d;
+  --panel2-rgb: 52 53 45;
+  --line: #49483e;
+  --line-rgb: 73 72 62;
+  --muted: #b0aea0;
+  --muted-rgb: 176 174 160;
+  --text: #f8f8f2;
+  --text-rgb: 248 248 242;
+  --accent: #a6e22e;
+  --accent-rgb: 166 226 46;
+  --accent2: #66d9ef;
+  --accent2-rgb: 102 217 239;
+  --accent3: #fd971f;
+  --accent3-rgb: 253 151 31;
+  --spotlight: rgba(166, 226, 46, 0.14);
+}
+
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-rgb: 248 250 252;
+  --panel: #ffffff;
+  --panel-rgb: 255 255 255;
+  --panel2: #f1f5f9;
+  --panel2-rgb: 241 245 249;
+  --line: #e2e8f0;
+  --line-rgb: 226 232 240;
+  --muted: #475569;
+  --muted-rgb: 71 85 105;
+  --text: #0f172a;
+  --text-rgb: 15 23 42;
+  --accent: #4f46e5;
+  --accent-rgb: 79 70 229;
+  --accent2: #0284c7;
+  --accent2-rgb: 2 132 199;
+  --accent3: #9333ea;
+  --accent3-rgb: 147 51 234;
+  --spotlight: rgba(79, 70, 229, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  /* Vazirmatn is always in the stack, so Persian text inside the English UI (and vice versa) never falls back to a random system font */
+  font-family: var(--font-geist-sans), var(--font-vazirmatn), system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Crisp Persian typography: prevent CSS letter-spacing from breaking cursive glyphs */
+html[lang="fa"] body {
+  font-family: var(--font-vazirmatn), var(--font-geist-sans), system-ui, sans-serif;
+  line-height: 1.85;
+}
+
+/* Persian glyphs inside monospace labels (e.g. "۰۱ / مسئله") must use Vazirmatn, not a random system font */
+html[lang="fa"] .font-mono {
+  font-family: var(--font-geist-mono), var(--font-vazirmatn), ui-monospace, monospace;
+}
+/* Form controls must never fall back to the browser's default font */
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+code,
+kbd,
+pre {
+  font-family: var(--font-geist-mono), var(--font-vazirmatn), ui-monospace, monospace;
+}
+/* Persian: Vazirmatn everywhere (including portals/modals), no letter-spacing, slightly larger micro-text */
+html[lang="fa"] body,
+html[lang="fa"] input,
+html[lang="fa"] textarea,
+html[lang="fa"] button {
+  font-family: var(--font-vazirmatn), var(--font-geist-sans), system-ui, sans-serif;
+}
+html[lang="fa"] * {
+  letter-spacing: 0 !important;
+}
+html[lang="fa"] .text-xs {
+  font-size: 0.8125rem;
+  line-height: 1.75;
+}
+html[lang="fa"] .text-\[10px\],
+html[lang="fa"] .text-\[11px\] {
+  font-size: 0.75rem;
+  line-height: 1.7;
+}
+html[lang="fa"] .uppercase {
+  text-transform: none;
+}
+/* Keep numbers and code snippets readable inside RTL text */
+kbd,
+code {
+  unicode-bidi: isolate;
+}
+
+html[lang="fa"] h1,
+html[lang="fa"] h2,
+html[lang="fa"] h3,
+html[lang="fa"] p,
+html[lang="fa"] span,
+html[lang="fa"] button,
+html[lang="fa"] a,
+html[lang="fa"] label {
+  letter-spacing: 0 !important;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.page-enter {
+  animation: page-enter 0.32s ease-out both;
+}
+
+/* Portrait: one pre-graded photo per theme (see ProfileImage). The wrapper clips and frames it. */
+/* zero-specificity defaults so utility classes (block, w-full, h-9 ...) always win */
+:where(.photo-frame) {
+  display: inline-block;
+}
+/* a bare `grid` gets one shrinkable column instead of an "auto" one that grows to its widest child */
+:where(.grid) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.photo-frame {
+  position: relative;
+  overflow: hidden;
+  line-height: 0;
+  vertical-align: top;
+  background: rgb(var(--bg-rgb));
+}
+.photo-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgb(var(--accent-rgb) / 0.28), inset 0 -48px 64px -40px rgb(var(--bg-rgb) / 0.55);
+}
+.photo-img {
+  animation: photo-fade 0.6s ease both;
+  transition: transform 0.5s ease;
+}
+.photo-frame:hover .photo-img {
+  transform: scale(1.02);
+}
+@keyframes photo-fade {
+  from {
+    opacity: 0;
+    filter: saturate(0.5) blur(4px);
+  }
+  to {
+    opacity: 1;
+    filter: none;
+  }
+}
+
+/* SEO lab */
+.lab-input {
+  width: 100%;
+  min-width: 0;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(var(--line-rgb));
+  background: rgb(var(--bg-rgb));
+  padding: 0.65rem 0.85rem;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: rgb(var(--text-rgb));
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.lab-input:focus {
+  border-color: rgb(var(--accent-rgb));
+  box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / 0.15);
+}
+@keyframes lab-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(2px); }
+}
+.lab-shake {
+  animation: lab-shake 0.45s ease;
+}
+@keyframes lab-pop {
+  from { opacity: 0; transform: scale(0.7) translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+.lab-pop {
+  animation: lab-pop 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
