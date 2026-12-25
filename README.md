@@ -1,29 +1,29 @@
 # AH.NOJABAIEE — Front-end × Technical SEO Portfolio
 
-\<p align="center">
+<p align="center">
 &#x20; \<strong>A VS Code-Inspired Interactive Developer Portfolio\</strong>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; A bilingual personal portfolio built with Next.js 15, featuring an interactive editor-like interface, technical SEO tools, and immersive project case studies.
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<a href="[https://ah-nojabaiee-portfolio.vercel.app](https://ah-nojabaiee-portfolio.vercel.app)">
 &#x20;   \<strong>🚀 LIVE DEMO — EXPLORE PORTFOLIO\</strong>
 &#x20; \</a>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio Preview" width="100%" />
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge\&logo=next.js)" alt="Next.js 15" />
 &#x20; \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react)" alt="React 19" />
 &#x20; \<img src="[https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript" />
 &#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge&logo=tailwindcss](https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge\&logo=tailwindcss)" alt="Tailwind CSS" />
-\</p>
+</p>
 
 ---
 
@@ -43,58 +43,58 @@ The portfolio presents my work, technical skills, professional experience, and a
 
 The VS Code-inspired workspace, featuring editor tabs, navigation, profile information, and a customizable interface.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/01-home.png" alt="Main Portfolio Interface" width="100%" />
-\</p>
+</p>
 
 ### 02. Command Palette
 
 Keyboard-driven navigation with a searchable command palette.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/02-command-palette.png" alt="Interactive Command Palette" width="100%" />
-\</p>
+</p>
 
 ### 03. Interactive Terminal
 
 An integrated terminal experience with custom commands and interactive responses.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/03-terminal.png" alt="Interactive Portfolio Terminal" width="100%" />
-\</p>
+</p>
 
 ### 04. Projects & Case Studies
 
 A closer look at selected projects, including Vamgard and Kiasho, with dedicated case studies and visual galleries.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/04-projects.png" alt="Projects and Case Studies" width="100%" />
 &#x20; \<img src="public/images/readme/04-projects1.png" alt="Projects and Case Studies" width="100%" />
-\</p>
+</p>
 
 ### 05. Live SEO Lab
 
 An interactive SEO evaluation environment with weighted rules, scoring, Google-style previews, and configurable test scenarios.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/05-seo-lab.png" alt="Interactive SEO Lab" width="100%" />
-\</p>
+</p>
 
 ### 06. Responsive Experience
 
 Designed to adapt across desktop and mobile screen sizes.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/06-responsive.png" alt="Responsive Portfolio Layout" width="100%" />
-\</p>
+</p>
 
 ### 07. Persian / RTL Support
 
 A fully bilingual experience with Persian typography and right-to-left layout support.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="public/images/readme/07-persian-rtl.png" alt="Persian RTL Portfolio Interface" width="100%" />
-\</p>
+</p>
 
 ---
 
@@ -351,6 +351,6 @@ I enjoy combining thoughtful UI/UX design, clean development practices, and Tech
 
 ---
 
-\<p align="center">   \<strong>Built with curiosity, creativity, and code.\</strong> \</p>
+<p align="center">   \<strong>Built with curiosity, creativity, and code.\</strong> \</p>
 
-\<p align="center">   \<a href="[https://https://ah-nojabaiee-portfolio.vercel.app/](https://https://ah-nojabaiee-portfolio.vercel.app/)">🚀 Live Portfolio\</a>   ·   \<a href="[https://github.com/Ahnojabaiee](https://github.com/Ahnojabaiee)">GitHub\</a> \</p>
+<p align="center">   \<a href="[https://https://ah-nojabaiee-portfolio.vercel.app/](https://https://ah-nojabaiee-portfolio.vercel.app/)">🚀 Live Portfolio\</a>   ·   \<a href="[https://github.com/Ahnojabaiee](https://github.com/Ahnojabaiee)">GitHub\</a> \</p>
