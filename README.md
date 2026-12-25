@@ -1,14 +1,14 @@
 # AH.NOJABAIEE
 
-\<p align="center">
+<p align="center">
 &#x20; \<strong>FRONT-END DEVELOPER · TECHNICAL SEO SPECIALIST\</strong>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; A VS Code-inspired interactive portfolio built to showcase my development journey, technical expertise, and creative projects.
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<a href="[https://ah-nojabaiee-portfolio.vercel.app/](https://ah-nojabaiee-portfolio.vercel.app/)">
 &#x20;   \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge&labelColor=161B22](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge\&labelColor=161B22)" alt="Explore Live Portfolio" />
 &#x20; \</a>
@@ -16,13 +16,13 @@
 &#x20; \<a href="[https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio](https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio)">
 &#x20;   \<img src="[https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=24292F](https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=24292F)" alt="View GitHub Source" />
 &#x20; \</a>
-\</p>
+</p>
 
-\<p align="center">   \<img src="./public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio — Homepage Preview" width="100%" /> \</p>
+<p align="center">   \<img src="./public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio — Homepage Preview" width="100%" /> \</p>
 
-\<h3 align="center">BUILT WITH\</h3>
+<h3 align="center">BUILT WITH\</h3>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square&logo=next.js&logoColor=FFFFFF&labelColor=000000](https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square\&logo=next.js\&logoColor=FFFFFF\&labelColor=000000)" alt="Next.js 15" />   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=20232A](https://img.shields.io/badge/React-19-61DAFB?style=flat-square\&logo=react\&logoColor=61DAFB\&labelColor=20232A)" alt="React 19" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=FFFFFF)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=FFFFFF](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=FFFFFF)" alt="Tailwind CSS" /> \</p>
+<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square&logo=next.js&logoColor=FFFFFF&labelColor=000000](https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square\&logo=next.js\&logoColor=FFFFFF\&labelColor=000000)" alt="Next.js 15" />   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=20232A](https://img.shields.io/badge/React-19-61DAFB?style=flat-square\&logo=react\&logoColor=61DAFB\&labelColor=20232A)" alt="React 19" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=FFFFFF)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=FFFFFF](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=FFFFFF)" alt="Tailwind CSS" /> \</p>
 
 ---
 
