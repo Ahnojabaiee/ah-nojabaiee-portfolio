@@ -1,42 +1,52 @@
 # AH.NOJABAIEE
 
 <p align="center">
-&#x20; <strong>FRONT-END DEVELOPER · TECHNICAL SEO SPECIALIST</strong>
+  <strong>FRONT-END DEVELOPER · TECHNICAL SEO SPECIALIST</strong>
 </p>
 
 <p align="center">
-&#x20; A VS Code-inspired interactive portfolio built to showcase my development journey, technical expertise, and creative projects.
+  An interactive, VS Code-inspired developer portfolio built to showcase my development journey, technical expertise, and creative projects.
 </p>
 
 <p align="center">
-&#x20; <a href="[https://ah-nojabaiee-portfolio.vercel.app](https://ah-nojabaiee-portfolio.vercel.app)">
-&#x20;   <img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge&labelColor=161B22](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge\&labelColor=161B22)" alt="Explore Live Portfolio" />
-&#x20; </a>
-&#x20; &nbsp;
-&#x20; <a href="[https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio](https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio)">
-&#x20;   <img src="[https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=24292F](https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=24292F)" alt="View GitHub Source" />
-&#x20; </a>
+  <a href="https://ah-nojabaiee-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Portfolio-7CFF6B?style=for-the-badge&labelColor=161B22" alt="Explore Live Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-View_Source-FFFFFF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=24292F" alt="View GitHub Source" />
+  </a>
 </p>
 
-<p align="center">   <img src="./public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio — Homepage Preview" width="100%" /> </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio — Homepage Preview" width="100%" />
+</p>
 
-<h3 align="center">BUILT WITH\</h3>
+<p align="center">
+  <strong>BUILT WITH</strong>
+</p>
 
-<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square&logo=next.js&logoColor=FFFFFF&labelColor=000000](https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square\&logo=next.js\&logoColor=FFFFFF\&labelColor=000000)" alt="Next.js 15" />   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=20232A](https://img.shields.io/badge/React-19-61DAFB?style=flat-square\&logo=react\&logoColor=61DAFB\&labelColor=20232A)" alt="React 19" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=FFFFFF)" alt="TypeScript" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=FFFFFF](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=FFFFFF)" alt="Tailwind CSS" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square&logo=next.js&logoColor=FFFFFF&labelColor=000000" alt="Next.js 15" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=20232A" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+</p>
 
 ---
 
-
-
 ## ✨ Overview
 
-AH.NOJABAIEE is a personal developer portfolio inspired by the familiar interface and workflow of Visual Studio Code.
+**AH.NOJABAIEE** is a personal developer portfolio inspired by the familiar interface and workflow of Visual Studio Code.
 
-Instead of a conventional portfolio layout, the experience uses an editor-style interface with navigation tabs, a file explorer, an interactive terminal, customizable themes, and keyboard-driven navigation.
+Rather than following a conventional portfolio layout, it recreates an interactive development workspace featuring editor-style navigation, a file explorer, an integrated terminal, customizable themes, and keyboard-driven interactions.
 
-The portfolio presents my work, technical skills, professional experience, and approach to front-end development and Technical SEO in a bilingual English/Persian environment.
+The portfolio showcases my projects, technical skills, professional experience, and approach to front-end development and Technical SEO through a bilingual English/Persian experience.
 
 **Designed to feel less like a traditional portfolio and more like an interactive development workspace.**
+
+---
 
 ## 📸 Preview
 
@@ -45,7 +55,7 @@ The portfolio presents my work, technical skills, professional experience, and a
 The VS Code-inspired workspace, featuring editor tabs, navigation, profile information, and a customizable interface.
 
 <p align="center">
-&#x20; <img src="public/images/readme/01-home.webp" alt="Main Portfolio Interface" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/01-home.webp" alt="Main Portfolio Interface" width="100%" />
 </p>
 
 ### 02. Command Palette
@@ -53,7 +63,7 @@ The VS Code-inspired workspace, featuring editor tabs, navigation, profile infor
 Keyboard-driven navigation with a searchable command palette.
 
 <p align="center">
-&#x20; <img src="public/images/readme/02-command-palette.webp" alt="Interactive Command Palette" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/02-command-palette.webp" alt="Interactive Command Palette" width="100%" />
 </p>
 
 ### 03. Interactive Terminal
@@ -61,7 +71,7 @@ Keyboard-driven navigation with a searchable command palette.
 An integrated terminal experience with custom commands and interactive responses.
 
 <p align="center">
-&#x20; <img src="public/images/readme/03-terminal.webp" alt="Interactive Portfolio Terminal" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/03-terminal.webp" alt="Interactive Portfolio Terminal" width="100%" />
 </p>
 
 ### 04. Projects & Case Studies
@@ -69,8 +79,11 @@ An integrated terminal experience with custom commands and interactive responses
 A closer look at selected projects, including Vamgard and Kiasho, with dedicated case studies and visual galleries.
 
 <p align="center">
-&#x20; <img src="public/images/readme/04-projects.webp" alt="Projects and Case Studies" width="100%" />
-&#x20; <img src="public/images/readme/04-projects1.webp" alt="Projects and Case Studies" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/04-projects.webp" alt="Projects and Case Studies" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/04-projects1.webp" alt="Project Gallery and Case Studies" width="100%" />
 </p>
 
 ### 05. Live SEO Lab
@@ -78,7 +91,7 @@ A closer look at selected projects, including Vamgard and Kiasho, with dedicated
 An interactive SEO evaluation environment with weighted rules, scoring, Google-style previews, and configurable test scenarios.
 
 <p align="center">
-&#x20; <img src="public/images/readme/05-seo-lab.webp" alt="Interactive SEO Lab" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/05-seo-lab.webp" alt="Interactive SEO Lab" width="100%" />
 </p>
 
 ### 06. Responsive Experience
@@ -86,15 +99,15 @@ An interactive SEO evaluation environment with weighted rules, scoring, Google-s
 Designed to adapt across desktop and mobile screen sizes.
 
 <p align="center">
-&#x20; <img src="public/images/readme/06-responsive.webp" alt="Responsive Portfolio Layout" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/06-responsive.webp" alt="Responsive Portfolio Layout" width="100%" />
 </p>
 
 ### 07. Persian / RTL Support
 
-A fully bilingual experience with Persian typography and right-to-left layout support.
+A bilingual experience with Persian typography and right-to-left layout support.
 
 <p align="center">
-&#x20; <img src="public/images/readme/07-persian-rtl.webp" alt="Persian RTL Portfolio Interface" width="100%" />
+  <img src="https://raw.githubusercontent.com/Ahnojabaiee/ah-nojabaiee-portfolio/main/public/images/readme/07-persian-rtl.webp" alt="Persian RTL Portfolio Interface" width="100%" />
 </p>
 
 ---
@@ -153,7 +166,7 @@ A fully bilingual experience with Persian typography and right-to-left layout su
 ## 🛠️ Tech Stack
 
 | Technology   | Purpose                                 |
-| ------------ | --------------------------------------- |
+| :----------- | :-------------------------------------- |
 | Next.js 15   | React framework and application routing |
 | React 19     | UI development                          |
 | TypeScript   | Type-safe development                   |
@@ -277,7 +290,7 @@ npm run build
 ## 📝 Customization
 
 | What to Edit                            | File                                              |
-| --------------------------------------- | ------------------------------------------------- |
+| :-------------------------------------- | :------------------------------------------------ |
 | Name, contact information, social links | `lib/site-config.ts`                              |
 | Resume paths and gallery configuration  | `lib/site-config.ts`                              |
 | Vamgard statistics                      | `lib/content.ts` → `vamgardStats`                 |
@@ -352,6 +365,22 @@ I enjoy combining thoughtful UI/UX design, clean development practices, and Tech
 
 ---
 
-<p align="center">   \<strong>Built with curiosity, creativity, and code.\</strong> \</p>
+<p align="center">
+  <strong>Built with curiosity, creativity, and code.</strong>
+</p>
 
-<p align="center">   \<a href="[https://https://ah-nojabaiee-portfolio.vercel.app/](https://https://ah-nojabaiee-portfolio.vercel.app/)">🚀 Live Portfolio\</a>   ·   \<a href="[https://github.com/Ahnojabaiee](https://github.com/Ahnojabaiee)">GitHub\</a> \</p>
+<p align="center">
+  <a href="https://ah-nojabaiee-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_LIVE_PORTFOLIO-7CFF6B?style=for-the-badge&labelColor=161B22" alt="Explore Live Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ahnojabaiee" target="_blank">
+    GitHub
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio" target="_blank">
+    Repository
+  </a>
+</p>
