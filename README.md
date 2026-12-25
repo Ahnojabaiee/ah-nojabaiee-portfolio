@@ -1,50 +1,356 @@
 # AH.NOJABAIEE — Front-end × Technical SEO Portfolio
 
-Bilingual (EN / FA, RTL + LTR) Next.js 15 portfolio for **Amirhossein Nojabaiee** (`امیرحسین نجبائی`).
+\<p align="center">
+&#x20; \<strong>A VS Code-Inspired Interactive Developer Portfolio\</strong>
+\</p>
 
-## Highlights
-- **Real SEO architecture**: dedicated App Router routes (`/`, `/about`, `/experience`, `/projects`, `/stack`, `/contact`), per-route titles/descriptions/canonicals, `sitemap.xml`, `robots.txt`, dynamic Open Graph image, JSON-LD `Person` schema, favicon.
-- **Persian typography done right**: Geist + Geist Mono + Vazirmatn with automatic glyph fallback, so Persian text is never rendered in a random system font — even inside monospace labels.
-- **VS Code–style UX**: `Ctrl+K` command palette (arrow keys + Enter), interactive terminal (`help`, `seo`, `theme dracula`, `lang fa`, `sudo hire amir`), 4 editor themes, animated tabs, route transitions.
-- **Two case studies**: Vamgard (Problem → Action → Result, growth chart, gallery with lightbox) and Kiasho Landing (personal concept project, 5-slide gallery, live demo + GitHub links).
-- **Live SEO Lab**: 17 weighted rules, animated score dial, per-rule "points earned", Google-style preview with real truncation, strong/weak presets. Fully bilingual.
-- **Theme-matched portrait**: the same photo, recolored per theme (`public/images/profile-{dark,dracula,monokai,light}.webp`).
-- **Self-hosted fonts** (Geist + Vazirmatn) — no Google Fonts request, so Persian text renders correctly everywhere, including in Iran.
-- **Resume (EN + FA)** with a download button that works reliably in Chrome.
+\<p align="center">
+&#x20; A bilingual personal portfolio built with Next.js 15, featuring an interactive editor-like interface, technical SEO tools, and immersive project case studies.
+\</p>
 
-## Run locally
-```bash
-npm install
-npm run dev      # http://localhost:3000
-npm run build    # production build
-npm run lint     # type-check
+\<p align="center">
+&#x20; \<a href="[https://ah-nojabaiee-portfolio.vercel.app](https://ah-nojabaiee-portfolio.vercel.app)">
+&#x20;   \<strong>🚀 LIVE DEMO — EXPLORE PORTFOLIO\</strong>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/01-home.webp" alt="AH.NOJABAIEE Portfolio Preview" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge\&logo=next.js)" alt="Next.js 15" />
+&#x20; \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react)" alt="React 19" />
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge\&logo=typescript)" alt="TypeScript" />
+&#x20; \<img src="[https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge&logo=tailwindcss](https://img.shields.io/badge/Tailwind_CSS-Styled-06B6D4?style=for-the-badge\&logo=tailwindcss)" alt="Tailwind CSS" />
+\</p>
+
+---
+
+## ✨ Overview
+
+AH.NOJABAIEE is a personal developer portfolio inspired by the familiar interface and workflow of Visual Studio Code.
+
+Instead of a conventional portfolio layout, the experience uses an editor-style interface with navigation tabs, a file explorer, an interactive terminal, customizable themes, and keyboard-driven navigation.
+
+The portfolio presents my work, technical skills, professional experience, and approach to front-end development and Technical SEO in a bilingual English/Persian environment.
+
+**Designed to feel less like a traditional portfolio and more like an interactive development workspace.**
+
+## 📸 Preview
+
+### 01. Main Interface
+
+The VS Code-inspired workspace, featuring editor tabs, navigation, profile information, and a customizable interface.
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/01-home.png" alt="Main Portfolio Interface" width="100%" />
+\</p>
+
+### 02. Command Palette
+
+Keyboard-driven navigation with a searchable command palette.
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/02-command-palette.png" alt="Interactive Command Palette" width="100%" />
+\</p>
+
+### 03. Interactive Terminal
+
+An integrated terminal experience with custom commands and interactive responses.
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/03-terminal.png" alt="Interactive Portfolio Terminal" width="100%" />
+\</p>
+
+### 04. Projects & Case Studies
+
+A closer look at selected projects, including Vamgard and Kiasho, with dedicated case studies and visual galleries.
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/04-projects.png" alt="Projects and Case Studies" width="100%" />
+&#x20; \<img src="public/images/readme/04-projects1.png" alt="Projects and Case Studies" width="100%" />
+\</p>
+
+### 05. Live SEO Lab
+
+An interactive SEO evaluation environment with weighted rules, scoring, Google-style previews, and configurable test scenarios.
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/05-seo-lab.png" alt="Interactive SEO Lab" width="100%" />
+\</p>
+
+### 06. Responsive Experience
+
+Designed to adapt across desktop and mobile screen sizes.
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/06-responsive.png" alt="Responsive Portfolio Layout" width="100%" />
+\</p>
+
+### 07. Persian / RTL Support
+
+A fully bilingual experience with Persian typography and right-to-left layout support.
+
+\<p align="center">
+&#x20; \<img src="public/images/readme/07-persian-rtl.png" alt="Persian RTL Portfolio Interface" width="100%" />
+\</p>
+
+---
+
+## 🚀 Features
+
+### VS Code-Inspired Interface
+
+- Editor-style navigation and animated tabs.
+- File-explorer-inspired navigation.
+- Interactive workspace layout.
+- Smooth page transitions.
+- Four customizable editor themes.
+
+### Interactive Experience
+
+- `Ctrl + K` command palette with keyboard navigation.
+- Interactive terminal with custom commands.
+- Theme switching and language controls.
+- Keyboard-friendly navigation.
+
+### Technical SEO
+
+- Dedicated App Router routes.
+- Per-page SEO metadata.
+- Canonical URLs.
+- Dynamic XML sitemap.
+- Robots.txt configuration.
+- Dynamic Open Graph image.
+- JSON-LD Person structured data.
+- Technical SEO Lab with 17 weighted evaluation rules.
+
+### Project Case Studies
+
+- Vamgard: Problem → Action → Result presentation.
+- Kiasho Landing: A personal landing-page concept.
+- Interactive image galleries and lightboxes.
+- Growth visualization and project details.
+
+### Bilingual Experience
+
+- English (LTR) and Persian (RTL).
+- Vazirmatn, Geist, and Geist Mono typography.
+- Theme-aware Persian and English interface.
+- Self-hosted fonts for reliable rendering.
+
+### Additional Features
+
+- Theme-matched profile portraits.
+- Downloadable English and Persian resumes.
+- Responsive layouts.
+- Self-hosted assets and fonts.
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology   | Purpose                                 |
+| ------------ | --------------------------------------- |
+| Next.js 15   | React framework and application routing |
+| React 19     | UI development                          |
+| TypeScript   | Type-safe development                   |
+| Tailwind CSS | Styling and responsive layouts          |
+| Geist        | Primary interface typography            |
+| Geist Mono   | Monospace typography                    |
+| Vazirmatn    | Persian typography                      |
+| JSON-LD      | Structured data for SEO                 |
+| App Router   | Page architecture and routing           |
+| Vercel       | Deployment and hosting                  |
+
+---
+
+## 📂 Project Structure
+
+```text
+ah-nojabaiee-portfolio/
+│
+├── app/
+│   ├── about/
+│   ├── experience/
+│   ├── projects/
+│   ├── stack/
+│   ├── contact/
+│   ├── opengraph-image.tsx
+│   ├── robots.ts
+│   ├── sitemap.ts
+│   └── ...
+│
+├── components/
+│   ├── AppShell.tsx
+│   ├── CommandPalette.tsx
+│   ├── InteractiveTerminal.tsx
+│   ├── ProjectGallery.tsx
+│   ├── SeoGrowthChart.tsx
+│   └── ...
+│
+├── lib/
+│   ├── site-config.ts
+│   └── content.ts
+│
+├── public/
+│   ├── images/
+│   │   ├── readme/
+│   │   ├── vamgard/
+│   │   ├── kiasho/
+│   │   └── ...
+│   ├── resume-en.pdf
+│   ├── resume-fa.pdf
+│   └── ...
+│
+├── resume-src/
+│
+├── .env.example
+├── .gitignore
+├── next.config.ts
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
 ```
 
-## Where to edit things
-| What | File |
-| --- | --- |
-| Name, email, phone, social links, resume paths, gallery | `lib/site-config.ts` |
-| Vamgard numbers (one object, used everywhere) | `lib/content.ts` → `vamgardStats` |
-| Monthly chart data | `components/SeoGrowthChart.tsx` → `roundedTrend` |
-| All texts (EN/FA), experience, skills | `lib/content.ts` |
-| Resumes | `public/resume-en.pdf`, `public/resume-fa.pdf` |
-| Kiasho links / gallery | `lib/site-config.ts` → `links.kiashoDemo`, `links.kiashoGithub`, `kiashoGallery`; copy in `lib/content.ts` → `kiashoCaseStudy` |
-| Themed profile photos | `lib/site-config.ts` → `media.profileByTheme` |
-| Resume sources (HTML + originals) | `resume-src/` |
-| Profile photo / screenshots | `public/images/` (see `public/images/README.txt`) |
+---
 
-## Deploy
-1. Push to GitHub.
-2. Import the repo in **Vercel** (or Netlify / Cloudflare Pages) — it is detected as Next.js automatically.
-3. Set `NEXT_PUBLIC_SITE_URL` to your final address (see `.env.example`), e.g. `https://ah-nojabaiee.com`.
-4. Add your custom domain in the host's dashboard and update the DNS records it shows.
-5. Submit `https://YOUR-DOMAIN/sitemap.xml` in Google Search Console.
+## ⚙️ Getting Started
 
-> GitHub Pages note: it only serves static files. This project uses a dynamic Open Graph image (`app/opengraph-image.tsx`, edge runtime), which is not compatible with `output: "export"`. Use Vercel/Netlify/Cloudflare for the simplest setup.
+### Prerequisites
 
-## Before you publish — checklist
-- [ ] Set the real domain in `NEXT_PUBLIC_SITE_URL`.
-- [ ] Replace the Lighthouse numbers in `lib/content.ts` with your own measured scores (they are currently targets).
-- [ ] Decide whether to keep your phone number public (`showPhone` in `lib/site-config.ts`).
-- [ ] **Make the `kiasho-landing-page` GitHub repo public**, or set `links.kiashoGithub` to `""` to hide the button.
-- [ ] Add your LinkedIn URL in `links.linkedin` (hidden while empty).
+Make sure you have the following installed:
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Ahnojabaiee/ah-nojabaiee-portfolio.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd ah-nojabaiee-portfolio
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file in the project root.
+
+Use `.env.example` as a reference and configure:
+
+```env
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
+```
+
+For production, replace the URL with your actual deployed domain.
+
+### 5. Run Development Server
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### 6. Production Build
+
+```bash
+npm run build
+```
+
+---
+
+## 📝 Customization
+
+| What to Edit                            | File                                              |
+| --------------------------------------- | ------------------------------------------------- |
+| Name, contact information, social links | `lib/site-config.ts`                              |
+| Resume paths and gallery configuration  | `lib/site-config.ts`                              |
+| Vamgard statistics                      | `lib/content.ts` → `vamgardStats`                 |
+| Monthly SEO growth chart                | `components/SeoGrowthChart.tsx` → `roundedTrend`  |
+| Website content and translations        | `lib/content.ts`                                  |
+| Kiasho links and gallery                | `lib/site-config.ts`                              |
+| Theme-specific profile images           | `lib/site-config.ts` → `media.profileByTheme`     |
+| Resume files                            | `public/resume-en.pdf` and `public/resume-fa.pdf` |
+| Resume source files                     | `resume-src/`                                     |
+| Screenshots and images                  | `public/images/`                                  |
+
+---
+
+## 🌐 Deployment
+
+This project is designed to work with modern Next.js hosting platforms.
+
+**Recommended: Vercel**
+
+1. Push the project to GitHub.
+2. Import the repository into [Vercel](https://vercel.com/).
+3. Select Next.js as the framework (automatically detected).
+4. Configure the required environment variables.
+5. Set `NEXT_PUBLIC_SITE_URL` to your production URL.
+6. Deploy the application.
+
+Every new push to the connected GitHub branch can automatically trigger a new deployment.
+
+> GitHub Pages is not recommended for this project because it uses dynamic Next.js functionality, including a dynamic Open Graph image.
+
+---
+
+## 🔍 SEO Configuration
+
+The project includes a dedicated SEO architecture designed around Next.js App Router.
+
+Implemented features include:
+
+- Route-specific metadata.
+- Canonical URL configuration.
+- XML sitemap generation.
+- Robots.txt generation.
+- Open Graph metadata and dynamic image generation.
+- Person structured data using JSON-LD.
+- Technical SEO evaluation interface.
+
+For production, make sure your final domain is configured correctly and submit your sitemap to [Google Search Console](https://search.google.com/search-console).
+
+---
+
+## 📌 Before Publishing
+
+- [ ] Configure the production URL in `NEXT_PUBLIC_SITE_URL`.
+- [ ] Verify Lighthouse metrics using real measurements or label them clearly as targets.
+- [ ] Review public contact information.
+- [ ] Verify the Kiasho GitHub repository visibility.
+- [ ] Configure LinkedIn and other social links.
+- [ ] Review resume files and remove information you do not want publicly accessible.
+- [ ] Test all routes and interactive features.
+- [ ] Verify the production build.
+- [ ] Test the deployed website on desktop and mobile.
+
+---
+
+## 👨‍💻 About Me
+
+**Amirhossein Nojabaiee — امیرحسین نجبائی**
+
+Front-end Developer focused on building modern web experiences, interactive interfaces, and technically optimized websites.
+
+I enjoy combining thoughtful UI/UX design, clean development practices, and Technical SEO to create products that are both engaging and discoverable.
+
+---
+
+\<p align="center">   \<strong>Built with curiosity, creativity, and code.\</strong> \</p>
+
+\<p align="center">   \<a href="[https://https://ah-nojabaiee-portfolio.vercel.app/](https://https://ah-nojabaiee-portfolio.vercel.app/)">🚀 Live Portfolio\</a>   ·   \<a href="[https://github.com/Ahnojabaiee](https://github.com/Ahnojabaiee)">GitHub\</a> \</p>

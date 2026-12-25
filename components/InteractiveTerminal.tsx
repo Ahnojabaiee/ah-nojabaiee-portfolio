@@ -215,7 +215,7 @@ export function InteractiveTerminal() {
                 <X size={15} />
               </button>
             </div>
-            <div className="h-52 overflow-y-auto px-4 py-3 font-mono text-xs leading-6 sm:text-sm">
+            <div className="h-82 overflow-y-auto px-4 py-3 font-mono text-xs leading-6 sm:text-sm">
               {lines.map((line) => (
                 <div
                   key={line.id}
